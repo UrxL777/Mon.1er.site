@@ -1,0 +1,47 @@
+
+body {font-family: Consola, monospace; 
+    background-color: #0f172a;      
+    color: white;                    
+    margin: 0;
+    padding: 0;
+    text-align: center;              
+}
+
+header {
+    background-color: #1e293b;       
+    padding: 30px;
+}
+
+
+section {
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #1f2937;       
+    border-radius: 10px;             
+    width: 80%;                       
+}
+
+
+h1 {
+    color: #38bdf8;                  
+}
+
+h2 {
+    color: #22c55e;                  
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 16px;
+    background-color: #38bdf8;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 40px;
+}
+
+
+button:hover {
+    background-color: #0ea5e9;
+}                                                                                                      
